@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-red-severity: #DC2626;
+  --color-amber-severity: #F59E0B;
+  --color-green-severity: #16A34A;
+  --color-blue-severity: #2563EB;
+  --color-sidebar: #0f172a;
+  --color-sidebar-hover: #1e293b;
+  --color-sidebar-active: #334155;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8fafc;
+}
+
+#root {
+  min-height: 100vh;
+}
